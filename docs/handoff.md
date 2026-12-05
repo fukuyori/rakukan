@@ -119,6 +119,7 @@ sudo cargo make install   # インストーラーを署名なしで作り、サ�
 | [Test_Procedure.md](Test_Procedure.md) | 実機の試験の手順・行う時期・0.13.1 からの結果（それより前は archive/Test_Results_to_2026-10-24.md） |
 | [version-update-checklist.md](version-update-checklist.md) | 版を上げるときに直すファイルと確認 |
 | [Candidate_Order_Plan.md](Candidate_Order_Plan.md) | 候補の並びの見直し（mozc に合わせる、ユーザー辞書の優先度 #29、珍しい記号 #79）。2026-11-21 に作成、未実装 |
+| [Short_Reading_Lattice_Plan.md](Short_Reading_Lattice_Plan.md) | 短い読み（`min_chars` 未満）の Space の変換に、mozc の方式（ラティス）の変換結果を足す。#96。2026-12-05 に作成、未実装 |
 | [Segment_Edit_Plan.md](Segment_Edit_Plan.md) / [Symbol_Leader_Input_Plan.md](Symbol_Leader_Input_Plan.md) | 検討中: 文節変換（#32）/ リーダー記号（#35） |
 | [GPU_MEMORY_LIFECYCLE.md](GPU_MEMORY_LIFECYCLE.md) | ホストが複数あっても GPU を圧迫しない根拠 |
 | [EXPLORER_CRASH_HISTORY.md](EXPLORER_CRASH_HISTORY.md) / [INVESTIGATION_GUIDE.md](INVESTIGATION_GUIDE.md) | Explorer の異常終了の対策の年表と、dump の解析の手順 |
